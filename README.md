@@ -51,6 +51,10 @@ Every field is optional in `cordis.patch.yml`:
 
 Anonymous GitHub access has restrictive rate limits. Set the configured token environment variable when repeated discovery exhausts the anonymous allowance.
 
+## Compatibility
+
+The verified baseline is DeepSeek Harness `0.1.1-rc.2` with Node.js `22.19+` or `24+` on the `web` profile. Compatibility with `0.1.0-rc.8` and `0.1.1-rc.1` remains unknown and is not claimed.
+
 ## Development
 
 ```sh
